@@ -1,0 +1,7 @@
+{
+  "name": "History Charts Card",
+  "content_in_root": true,
+  "filename": "history-charts-card.js",
+  "homeassistant": "2026.12.0",
+  "render_readme": true
+}

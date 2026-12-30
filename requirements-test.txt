@@ -1,0 +1,4 @@
+aiohttp
+homeassistant==2026.12.3
+playwright
+pytest

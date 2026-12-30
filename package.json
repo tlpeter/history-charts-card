@@ -1,0 +1,10 @@
+{
+  "name": "history-charts-card",
+  "version": "0.1.0-beta.1",
+  "private": true,
+  "description": "Day, week, month, year and compare charts for Home Assistant dashboards",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test tests/calculations.test.js" }
+}
