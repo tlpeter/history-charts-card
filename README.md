@@ -78,6 +78,13 @@ return_entities:
 - Old data of Domoticz is not imported.
 - Not in this version: costs, heat maps, cumulative charts, dew point and other extra temperature charts, the wind rose and the brightness chart for lamps.
 
+## Report a bug or ask for something
+
+- **Something does not work, or a number is wrong:** [report a bug](https://github.com/tlpeter/history-charts-card/issues/new?template=bug_report.yml).
+- **You miss a chart or a function:** [send a request](https://github.com/tlpeter/history-charts-card/issues/new?template=feature_request.yml).
+
+You need a free GitHub account. English and Dutch are both fine. Everybody can read your report, so leave out names, addresses, tokens and links to your Home Assistant.
+
 ## About Domoticz
 
 This card is not made by Domoticz. It shows the same types of charts, but all code is our own: nothing of Domoticz or Highcharts is in it.

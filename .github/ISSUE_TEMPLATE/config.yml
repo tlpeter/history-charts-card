@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How does the card work? / Uitleg
+    url: https://github.com/tlpeter/history-charts-card#readme
+    about: Installation, settings, and why some sensors have no month or year chart.

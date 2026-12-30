@@ -1,0 +1,27 @@
+name: Request / Wens
+description: An idea for a new chart or function. English or Dutch.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Dutch. Please [look first](https://github.com/tlpeter/history-charts-card/issues?q=is%3Aissue+label%3Aenhancement) if your idea is already there, and give it a 👍.
+        **Everybody can read this.** Leave out names, addresses and links to your Home Assistant.
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What would you use it for?
+      description: For example the sensor you want to see, and what you want to learn from the chart.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A screenshot of Domoticz or another program helps. Drag it into this field.

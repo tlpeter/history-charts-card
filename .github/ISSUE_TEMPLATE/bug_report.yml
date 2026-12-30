@@ -1,0 +1,66 @@
+name: Bug report / Fout melden
+description: Something does not work or shows a wrong number. English or Dutch.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. You can write in English or Dutch.
+        **Everybody can read this.** Remove names, addresses, tokens and links to your Home Assistant from text and screenshots.
+  - type: input
+    id: card
+    attributes:
+      label: Version of the card
+      description: "Home Assistant: Settings → Marketplace → History Charts Card."
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: ha
+    attributes:
+      label: Version of Home Assistant
+      description: Settings → About.
+      placeholder: 2026.12.4
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where do you see it?
+      multiple: true
+      options:
+        - Browser on a computer
+        - Home Assistant app on Android
+        - Home Assistant app on iPhone or iPad
+        - Wall tablet
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of sensor?
+      options:
+        - Temperature, humidity, power or another measurement
+        - Electricity, gas, water, hours or another meter
+        - Lamp, switch, door or something else that is on or off
+        - Not about one kind
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens, and what did you expect?
+      description: Name the chart (last 7 days, last month, last year or compare). For a wrong number, also write the right one and where you see it.
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Settings of the card
+      description: "Edit the card, choose **Show code editor** and copy the text. You may change the names of your sensors."
+      render: yaml
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshot or error text
+      description: Drag a picture into this field.
